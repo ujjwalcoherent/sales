@@ -1,28 +1,59 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Type of Training": {
+      "Prospecting & Lead Generation": {},
+      "Pitching & Objection Handling": {},
+      "Negotiation & Closing": {},
+      "Sales Process & Methodology": {},
+      "Account Management & Retention Selling": {},
+      "Sales Leadership & Coaching Skills": {},
+      "Customer-Centric & Consultative Selling": {},
+      "Technology-Augmented Selling (CRM, AI tools, data-driven selling)": {},
+      "Channel & Partner Sales": {},
+      "Product & Industry-Specific Knowledge": {},
+      "Revenue Operations & Sales Analytics Skills": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Target User Role": {
+      "Sales Development Representatives (SDRs / BDRs)": {},
+      "Account Executives (New Business / Closers)": {},
+      "Account Managers & Customer Success Managers": {},
+      "Sales Managers & Directors": {},
+      "Revenue Operations (RevOps) Teams": {},
+      "Pre-Sales & Solution Consultants": {},
+      "Channel Partners & Distributors": {},
+      "Other (C-Suite / GTM Leaders)": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Delivery Mode": {
+      "Instructor-Led Training (ILT)": {},
+      "Virtual Instructor-Led Training (VILT)": {},
+      "Self-Paced Digital Learning (LMS / e-learning)": {},
+      "Simulation & AI-Powered Role-Play": {},
+      "Microlearning & Mobile Learning": {},
+      "On-the-Job & Embedded Coaching": {},
+      "Blended (Multi-mode Structured Programme)": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Technology Type": {
+      "Learning Management Systems (LMS / Content Platforms)": {},
+      "AI-Powered Role-Play & Coaching Platforms": {},
+      "Sales Enablement & CRM-Integrated Platforms": {},
+      "Predictive Analytics & Performance Intelligence Tools": {},
+      "Dedicated Microlearning & Mobile-First Platforms": {}
+    },
+    "By Enterprise Size": {
+      "Large Enterprises (1,000+ employees)": {},
+      "Mid-Market (100-999 employees)": {},
+      "Small Business & SMEs (Up to 100 employees)": {}
+    },
+    "By Industry Vertical": {
+      "Banking, Financial Services & Insurance (BFSI)": {},
+      "Healthcare & Life Sciences": {},
+      "Manufacturing, Automotive & Industrial": {},
+      "Energy & Utilities": {},
+      "IT, Technology and Telecommunications": {},
+      "Retail & E-Commerce": {},
+      "Consumer Goods & FMCG": {},
+      "Real Estate & Property Services": {},
+      "Others (Public Sector, Logistics & Transportation, etc.)": {}
     },
     "By Region": {
       "North America": {
@@ -37,26 +68,6 @@
         "Spain": {},
         "Russia": {},
         "Rest of Europe": {}
-      },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
       }
     }
   }

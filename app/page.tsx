@@ -204,7 +204,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Global Normothermic Machine Perfusion Market'}
+                {dashboardName || 'North America and Europe Sales Training Market'}
               </h2>
             </div>
           </div>
@@ -214,6 +214,11 @@ export default function DashboardPage() {
         {/* Global KPI Cards */}
         <div className="mb-6">
           <GlobalKPICards />
+        </div>
+
+        {/* Demo Data Note */}
+        <div className="mb-6 bg-yellow-50 border border-yellow-300 rounded-lg px-4 py-3 text-sm text-yellow-800">
+          <strong>NOTE:</strong> All the data in the dashboard is demo data. No real-world data is related to this.
         </div>
 
 
